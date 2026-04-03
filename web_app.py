@@ -241,7 +241,7 @@ if 'example_query' in st.session_state:
 
 
 if len(st.session_state.messages) == 0:
-    st.info("👋 Hello! I'm your AI research assistant. Ask my anything!")
+    st.info("👋 Hello! I'm your AI research assistant. Ask me anything!")
 
     col1, col2 = st.columns(2)
 
