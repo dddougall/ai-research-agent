@@ -1,0 +1,22 @@
+# Environment variables (NEVER commit this!)
+.env
+
+# Python
+__pycache__/
+*.pyc 
+*.pyo 
+*.pyd 
+.Python
+myenv/
+venv/
+.venv/
+
+# Streamlit 
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+...
